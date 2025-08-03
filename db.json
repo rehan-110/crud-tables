@@ -1,0 +1,18 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "farhan",
+      "address": "NY, USA",
+      "phone": "1234567890"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "farhan",
+      "address": "CA, USA",
+      "phone": "9876543210"
+    }
+  ]
+}
